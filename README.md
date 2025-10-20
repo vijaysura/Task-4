@@ -47,5 +47,5 @@ The pipeline builds and Dockerizes both the **Task 1 backend** and **Task 3 fron
 
 ## 👤 Author
 
-**[Your Name]**  
+**[SURA VIJAY RAGHAVA REDDY]**  
 
